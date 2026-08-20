@@ -7,9 +7,8 @@ This portfolio showcases projects focused on data analysis, dashboard developmen
 ## Projects
 
 ### NYC Rideshare Operations | Power BI
+<img width="1325" height="740" alt="Nyc-rideshare -dashoard" src="https://github.com/user-attachments/assets/775ff8da-7cf5-41c1-a392-66c366c85ad1" />
 
-
-![NYC Rideshare Operations Dashboard](https://github.com/Project-origination/Data-analytics-portfolio/blob/main/Nyc-rideshare-dashboard.JPG?raw=true)
 
 
 Interactive Power BI dashboard analyzing rideshare activity in New York City, with a focus on operational performance, mobility patterns and service quality.
